@@ -1,0 +1,1 @@
+It is a plate that contains a straight line in the street located in the city center. 
